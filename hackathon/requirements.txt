@@ -1,0 +1,38 @@
+fastapi
+uvicorn
+pydantic
+httpx
+requests
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+psycopg2-binary
+redis
+celery
+# ML & NLP
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+transformers
+torch
+spacy
+scispacy
+https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_sm-0.5.4.tar.gz
+sentence-transformers
+faiss-cpu
+# OCR & Document Processing
+pytesseract
+opencv-python
+pymupdf
+pdfplumber
+# FHIR
+fhir.resources
+# Utilities
+python-dotenv
+uuid
+aiofiles
+jinja2
+fpdf
